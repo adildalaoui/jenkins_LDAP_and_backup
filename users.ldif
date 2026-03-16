@@ -1,0 +1,28 @@
+dn: uid=adminuser,ou=users,dc=adildal,dc=com
+objectClass: inetOrgPerson
+uid: adminuser
+sn: Admin
+cn: Admin User
+userPassword: adminpass
+
+dn: uid=devuser1,ou=users,dc=adildal,dc=com
+objectClass: inetOrgPerson
+uid: devuser1
+sn: Developer1
+cn: Dev User1
+userPassword: devpass1
+
+dn: uid=devuser2,ou=users,dc=adildal,dc=com
+objectClass: inetOrgPerson
+uid: devuser2
+sn: Developer2
+cn: Dev User2
+userPassword: devpass2
+
+dn: uid=viewer1,ou=users,dc=adildal,dc=com
+objectClass: inetOrgPerson
+uid: viewer1
+sn: Viewer1
+cn: Viewer User1
+userPassword: viewerpass1
+

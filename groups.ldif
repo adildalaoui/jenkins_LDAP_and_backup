@@ -1,0 +1,16 @@
+dn: cn=jenkins-admins,ou=groups,dc=adildal,dc=com
+objectClass: groupOfNames
+cn: jenkins-admins
+member: uid=adminuser,ou=users,dc=adildal,dc=com
+
+dn: cn=jenkins-devs,ou=groups,dc=adildal,dc=com
+objectClass: groupOfNames
+cn: jenkins-devs
+member: uid=devuser1,ou=users,dc=adildal,dc=com
+member: uid=devuser2,ou=users,dc=adildal,dc=com
+
+dn: cn=jenkins-viewers,ou=groups,dc=adildal,dc=com
+objectClass: groupOfNames
+cn: jenkins-viewers
+member: uid=viewer1,ou=users,dc=adildal,dc=com
+

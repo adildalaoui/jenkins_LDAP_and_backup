@@ -1,0 +1,8 @@
+dn: ou=users,dc=adildal,dc=com
+objectClass: organizationalUnit
+ou: users
+
+dn: ou=groups,dc=adildal,dc=com
+objectClass: organizationalUnit
+ou: groups
+
